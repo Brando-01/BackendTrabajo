@@ -1,0 +1,5 @@
+keys:["noticiasIniciales"]
+has noticiasIniciales:true
+type noticias:object
+isArray:true
+previewKeys:["noticiasIniciales"]
