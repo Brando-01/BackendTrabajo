@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1765717055919",
+    "registrationDate": "2025-12-14T12:57:35.919Z",
+    "isActive": true,
+    "totalOrders": 1,
+    "totalSpent": 82.98,
+    "fullName": "Jhack",
+    "email": "Jhack@gmail.com",
+    "nickname": "jhack",
+    "avatar": "/img/default-avatar.png",
+    "country": "Reino Mágico"
+  },
+  {
+    "id": "3",
+    "email": "jairo@email.com",
+    "avatar": "/img/JEP.jpg",
+    "fullName": "Jairo",
+    "isActive": true,
+    "nickname": "Jep365",
+    "lastLogin": "2025-10-07",
+    "totalSpent": 479.92,
+    "totalOrders": 8,
+    "registrationDate": "2025-03-10"
+  },
+  {
+    "id": "2",
+    "email": "dominic@email.com",
+    "avatar": "/img/Domo.jpg",
+    "fullName": "Gonzalo",
+    "isActive": true,
+    "nickname": "GonzaloPaz",
+    "lastLogin": "2025-10-06",
+    "totalSpent": 149.97,
+    "totalOrders": 3,
+    "registrationDate": "2025-02-20"
+  },
+  {
+    "id": "1",
+    "email": "brando@gmail.com",
+    "avatar": "/img/Andresaurio.png",
+    "fullName": "Brandon",
+    "isActive": true,
+    "nickname": "BrandonBp",
+    "lastLogin": "2025-10-05",
+    "totalSpent": 299.95,
+    "totalOrders": 5,
+    "registrationDate": "2025-01-15"
+  },
+  {
+    "id": "1765597927946",
+    "email": "vfsfs@gmail.com",
+    "avatar": "/img/default-avatar.png",
+    "country": "Reino Mágico",
+    "fullName": "slfnsvbsf",
+    "isActive": true,
+    "nickname": "Brrrrr",
+    "totalSpent": 34.99,
+    "totalOrders": 1,
+    "registrationDate": "2025-12-13T03:52:07.946Z"
+  }
+]

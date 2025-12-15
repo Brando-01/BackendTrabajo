@@ -1,0 +1,6 @@
+modulePath:C:\Users\BRANDON\Downloads\TRabajoWEB\Backend\data\noticias.js
+raw length:0
+cleaned preview:
+exportConstMatch=false
+startIndex=-1
+arraySourcePresent=false
